@@ -2,17 +2,6 @@
 
 **Web Application Developer** from Pakistan — I build modern web applications with **React & Next.js**.
 
-## 🚀 What I'm building right now
-
-A **used-phone checking platform for mobile shopkeepers**:
-
-- The shopkeeper subscribes and gets a unique link
-- The link opens in the seller's phone browser and runs hardware tests — screen, touch, cameras, microphone, speaker and sensors
-- Guided camera checks capture the phone's physical condition (scratches, signs of opening, lens dust)
-- The complete report appears on the shopkeeper's screen, so he can decide whether the phone is worth buying
-
-Built with **Next.js, TypeScript and MySQL** — designed and developed by me, end to end.
-
 ## 🧰 My toolbox
 
 - **Frontend:** React, Next.js, JavaScript, TypeScript, HTML, CSS, Tailwind CSS
