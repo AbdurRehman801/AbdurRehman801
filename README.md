@@ -1,4 +1,8 @@
-# Hi there 👋 I'm Yasir Abdul Rehman
+<div align="center">
+
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Hi+there!+I%27m+Yasir+Abdul+Rehman;Web+Application+Developer;React+%26+Next.js+Developer;Building+my+first+real+product)
+
+</div>
 
 **Web Application Developer** from Pakistan — I build modern web applications with **React & Next.js**.
 
@@ -28,6 +32,16 @@ Writing code since **2021**. I started with HTML/CSS/JavaScript practice project
 ![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AbdurRehman801&theme=tokyo_night)
 
 ![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AbdurRehman801&theme=tokyo_night)
+
+![GitHub streak](https://streak-stats.demolab.com?user=AbdurRehman801&theme=tokyonight)
+
+## 🐍 Contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbdurRehman801/AbdurRehman801/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbdurRehman801/AbdurRehman801/output/github-contribution-grid-snake.svg">
+  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/AbdurRehman801/AbdurRehman801/output/github-contribution-grid-snake.svg">
+</picture>
 
 ## 📫 Reach me
 
