@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="260" viewBox="0 0 580 260">
+<defs><linearGradient id="n" x1="0%" x2="100%"><stop offset="0%" stop-color="#6366F1"/><stop offset="55%" stop-color="#8B5CF6"/><stop offset="100%" stop-color="#38BDF8"/></linearGradient>
+<radialGradient id="g"><stop offset="0%" stop-color="#6366F1" stop-opacity=".35"/><stop offset="100%" stop-color="#6366F1" stop-opacity="0"/></radialGradient>
+<filter id="s" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="580" height="260" rx="22" fill="#0B0B12"/><circle cx="500" cy="20" r="170" fill="url(#g)"/>
+<rect x="6" y="6" width="568" height="248" rx="18" fill="none" stroke="url(#n)" stroke-width="2" filter="url(#s)"/>
+<rect x="6" y="6" width="568" height="248" rx="18" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="140 1680" stroke-linecap="round" filter="url(#s)"><animate attributeName="stroke-dashoffset" values="1680;0" dur="7s" repeatCount="indefinite"/></rect>
+<g fill="#fff"><circle cx="70" cy="70" r="1.6"><animate attributeName="opacity" values=".1;1;.1" dur="2.6s" repeatCount="indefinite"/></circle><circle cx="440" cy="210" r="1.6"><animate attributeName="opacity" values="1;.1;1" dur="3s" repeatCount="indefinite"/></circle><circle cx="290" cy="46" r="1.4"><animate attributeName="opacity" values=".2;1;.2" dur="2.2s" repeatCount="indefinite"/></circle></g>
+<text x="42" y="52" font-family="Segoe UI,Arial" font-size="21" font-weight="800" letter-spacing="3" fill="#fff">PROJECT FILE 03 · ACTIVE</text>
+<text x="538" y="52" text-anchor="end" font-family="Segoe UI,Arial" font-size="14" font-weight="700" letter-spacing="2" fill="#34D399"></text>
+<text x="42" y="118" font-family="Segoe UI,Arial" font-size="30" font-weight="800" fill="#fff">React_Quiz_App</text>
+<text x="42" y="158" font-family="Segoe UI,Arial" font-size="17" fill="#C7C7D9">Quiz application built with React, with instant results.</text>
+<circle cx="52" cy="216" r="7" fill="#F7DF1E"/><text x="70" y="222" font-family="Segoe UI,Arial" font-size="16" fill="#D6D6E8">JavaScript</text>
+<circle cx="520" cy="208" r="24" fill="none" stroke="url(#n)" stroke-width="2" filter="url(#s)"/><text x="520" y="217" text-anchor="middle" font-family="Segoe UI,Arial" font-size="20" fill="#A78BFA">↗</text></svg>

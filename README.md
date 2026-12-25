@@ -52,10 +52,22 @@ I'm a **Frontend Developer from Karachi, Pakistan**, building fast, premium web 
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AbdurRehman801&theme=tokyo_night" alt="GitHub stats" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AbdurRehman801&theme=tokyo_night" alt="Top languages" />
+<img src="./assets/readout.svg" width="100%" alt="Developer readout: 179 contributions, 27 repositories, coding since 2021" />
+
+<img src="./assets/languages.svg" width="72%" alt="Language stack: JavaScript, HTML, CSS, TypeScript, PHP" />
 
 <img src="https://streak-stats.demolab.com?user=AbdurRehman801&theme=tokyonight&hide_border=true&background=0B0B12&ring=8B5CF6&fire=E879F9&currStreakLabel=A78BFA&sideLabels=38BDF8&dates=D6D6E8" alt="GitHub streak" />
+
+</div>
+
+## Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/AbdurRehman801/Campus_App"><img src="./assets/project-1.svg" width="49%" alt="Campus_App" /></a>
+<a href="https://github.com/AbdurRehman801/Chatty-V2"><img src="./assets/project-2.svg" width="49%" alt="Chatty-V2" /></a>
+<a href="https://github.com/AbdurRehman801/React_Quiz_App"><img src="./assets/project-3.svg" width="49%" alt="React Quiz App" /></a>
+<a href="https://github.com/AbdurRehman801/Javascript-Problems-with-Solutions"><img src="./assets/project-4.svg" width="49%" alt="JavaScript Problems with Solutions" /></a>
 
 </div>
 
