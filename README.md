@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Yasir Abdul Rehman — React & Next.js Frontend Developer, Karachi, Pakistan" />
+<img src="./assets/hero-3d.svg" width="100%" alt="Yasir Abdul Rehman — React & Next.js Frontend Developer, Karachi, Pakistan" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=760&lines=Building+premium+web+apps;React+%7C+Next.js+%7C+Tailwind+CSS;Dashboards%2C+e-commerce+%26+web+products;From+Karachi%2C+Pakistan" alt="Typing headline" />
 
@@ -11,7 +11,7 @@
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="./assets/divider-neon.svg" width="100%" alt="" />
 
 ## About Me
 
@@ -22,9 +22,9 @@ I'm a **Frontend Developer from Karachi, Pakistan**, building fast, premium web 
 - Focused on clean UI, smooth animations and performance
 - Open to freelance projects and agency collaboration
 
-<img src="./assets/showcase.svg" width="100%" alt="Developer config card" />
+<img src="./assets/showcase-3d.svg" width="100%" alt="Developer config card" />
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="./assets/divider-neon.svg" width="100%" alt="" />
 
 ## Tech Stack
 
@@ -46,16 +46,16 @@ I'm a **Frontend Developer from Karachi, Pakistan**, building fast, premium web 
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="./assets/divider-neon.svg" width="100%" alt="" />
 
 ## GitHub Stats
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AbdurRehman801&theme=tokyo_night" alt="GitHub stats" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AbdurRehman801&theme=tokyo_night" alt="Top languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=AbdurRehman801&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B0B12&title_color=A78BFA&icon_color=38BDF8&text_color=D6D6E8&ring_color=8B5CF6" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdurRehman801&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B0B12&title_color=A78BFA&text_color=D6D6E8" alt="Top languages" />
 
-<img src="https://streak-stats.demolab.com?user=AbdurRehman801&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=AbdurRehman801&theme=tokyonight&hide_border=true&background=0B0B12&ring=8B5CF6&fire=E879F9&currStreakLabel=A78BFA&sideLabels=38BDF8&dates=D6D6E8" alt="GitHub streak" />
 
 </div>
 
@@ -63,15 +63,11 @@ I'm a **Frontend Developer from Karachi, Pakistan**, building fast, premium web 
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbdurRehman801/AbdurRehman801/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbdurRehman801/AbdurRehman801/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/AbdurRehman801/AbdurRehman801/output/github-contribution-grid-snake.svg" />
-</picture>
+<img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/AbdurRehman801/AbdurRehman801/output/github-contribution-grid-snake-dark.svg" />
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="./assets/divider-neon.svg" width="100%" alt="" />
 
 <div align="center">
 

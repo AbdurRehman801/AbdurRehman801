@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs><linearGradient id="n" x1="0%" x2="100%"><stop offset="0%" stop-color="#6366F1"/><stop offset="55%" stop-color="#8B5CF6"/><stop offset="100%" stop-color="#38BDF8"/></linearGradient>
+<filter id="s" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1200" height="300" rx="24" fill="#0B0B12"/>
+<rect x="8" y="8" width="1184" height="284" rx="20" fill="none" stroke="url(#n)" stroke-width="2.5" filter="url(#s)"/>
+<rect x="8" y="8" width="1184" height="284" rx="20" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="160 1300" stroke-linecap="round" filter="url(#s)"><animate attributeName="stroke-dashoffset" values="1460;0" dur="6s" repeatCount="indefinite"/></rect>
+<g font-family="Consolas, Fira Code, monospace" font-size="21">
+<circle cx="52" cy="48" r="8" fill="#F87171"/><circle cx="82" cy="48" r="8" fill="#FBBF24"/><circle cx="112" cy="48" r="8" fill="#34D399"/>
+<text x="150" y="56" fill="#8B8BA7" font-size="17">yasir.config.js</text>
+<text x="56" y="108" fill="#E879F9">const</text><text x="128" y="108" fill="#fff">developer</text><text x="252" y="108" fill="#38BDF8">= {</text>
+<text x="92" y="146" fill="#A78BFA">stack:</text><text x="180" y="146" fill="#FDE68A">["React", "Next.js", "Tailwind", "GSAP"]</text><text x="660" y="146" fill="#fff">,</text>
+<text x="92" y="184" fill="#A78BFA">focus:</text><text x="180" y="184" fill="#FDE68A">"Premium UI + real products"</text><text x="560" y="184" fill="#fff">,</text>
+<text x="92" y="222" fill="#A78BFA">based:</text><text x="180" y="222" fill="#FDE68A">"Karachi, Pakistan"</text>
+<text x="56" y="260" fill="#38BDF8">};</text>
+<rect x="92" y="244" width="12" height="24" fill="#A78BFA"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+</g>
+<g transform="translate(960,150)" stroke="url(#n)" stroke-width="2" fill="rgba(139,92,246,.08)" filter="url(#s)">
+<g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="18s" repeatCount="indefinite"/>
+<path d="M0 -86 L74 -43 L74 43 L0 86 L-74 43 L-74 -43 Z"/><path d="M0 -86 L0 0 L74 -43 M0 0 L-74 -43 M0 0 L0 86"/>
+</g>
+<circle r="10" fill="#38BDF8" stroke="none"><animate attributeName="r" values="8;13;8" dur="2.4s" repeatCount="indefinite"/></circle>
+</g>
+<g fill="#fff"><circle cx="820" cy="60" r="2"><animate attributeName="opacity" values=".1;1;.1" dur="2.6s" repeatCount="indefinite"/></circle><circle cx="1120" cy="250" r="2"><animate attributeName="opacity" values="1;.1;1" dur="3s" repeatCount="indefinite"/></circle><circle cx="760" cy="240" r="1.7"><animate attributeName="opacity" values=".2;1;.2" dur="2.2s" repeatCount="indefinite"/></circle></g>
+</svg>
