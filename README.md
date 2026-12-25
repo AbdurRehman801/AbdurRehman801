@@ -22,6 +22,8 @@ I'm a **Frontend Developer from Karachi, Pakistan**, building fast, premium web 
 - Focused on clean UI, smooth animations and performance
 - Open to freelance projects and agency collaboration
 
+<img src="./assets/showcase.svg" width="100%" alt="Developer config card" />
+
 <img src="./assets/divider.svg" width="100%" alt="" />
 
 ## Tech Stack
