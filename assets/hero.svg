@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Yasir Abdul Rehman, React and Next.js Frontend Developer, Karachi Pakistan">
+  <defs>
+    <linearGradient id="neon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366F1"><animate attributeName="stop-color" values="#6366F1;#38BDF8;#8B5CF6;#6366F1" dur="8s" repeatCount="indefinite"/></stop>
+      <stop offset="50%" stop-color="#8B5CF6"><animate attributeName="stop-color" values="#8B5CF6;#6366F1;#38BDF8;#8B5CF6" dur="8s" repeatCount="indefinite"/></stop>
+      <stop offset="100%" stop-color="#38BDF8"><animate attributeName="stop-color" values="#38BDF8;#8B5CF6;#6366F1;#38BDF8" dur="8s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.55"/><stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.4"/><stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#262636" stroke-width="1" opacity="0.55"/></pattern>
+  </defs>
+  <rect width="1200" height="380" rx="28" fill="#0B0B12"/>
+  <rect width="1200" height="380" rx="28" fill="url(#grid)"/>
+  <circle cx="150" cy="70" r="190" fill="url(#glow1)"><animate attributeName="cx" values="150;230;150" dur="10s" repeatCount="indefinite"/></circle>
+  <circle cx="1060" cy="320" r="210" fill="url(#glow2)"><animate attributeName="cy" values="320;250;320" dur="12s" repeatCount="indefinite"/></circle>
+  <rect x="10" y="10" width="1180" height="360" rx="24" fill="none" stroke="url(#neon)" stroke-width="3" filter="url(#soft)"/>
+  <rect x="10" y="10" width="1180" height="360" rx="24" fill="none" stroke="#A78BFA" stroke-width="3" stroke-dasharray="180 1400" stroke-linecap="round" filter="url(#soft)">
+    <animate attributeName="stroke-dashoffset" values="1580;0" dur="6s" repeatCount="indefinite"/>
+  </rect>
+  <g font-family="Segoe UI, Inter, Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="88" font-size="21" letter-spacing="6" fill="#38BDF8" font-weight="600">&lt; HELLO WORLD /&gt;</text>
+    <text x="600" y="168" font-size="68" font-weight="800" fill="#FFFFFF">Yasir Abdul Rehman</text>
+    <text x="600" y="222" font-size="30" font-weight="600" fill="url(#neon)">React &amp; Next.js Frontend Developer</text>
+    <text x="600" y="268" font-size="20" fill="#C7C7D9">Building premium web apps, dashboards &amp; e-commerce experiences</text>
+    <g font-size="17" font-weight="600">
+      <rect x="368" y="296" width="150" height="38" rx="19" fill="#14141F" stroke="#6366F1"/><text x="443" y="321" fill="#A78BFA">Karachi, PK</text>
+      <rect x="532" y="296" width="170" height="38" rx="19" fill="#14141F" stroke="#8B5CF6"/><text x="617" y="321" fill="#C4B5FD">Since 2021</text>
+      <rect x="716" y="296" width="150" height="38" rx="19" fill="#14141F" stroke="#38BDF8"/><text x="791" y="321" fill="#7DD3FC">Open to Work</text>
+    </g>
+  </g>
+  <g fill="#A78BFA"><circle cx="90" cy="300" r="3"><animate attributeName="opacity" values="0.2;1;0.2" dur="3s" repeatCount="indefinite"/></circle><circle cx="1110" cy="80" r="3"><animate attributeName="opacity" values="1;0.2;1" dur="3.5s" repeatCount="indefinite"/></circle><circle cx="1020" cy="120" r="2"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.6s" repeatCount="indefinite"/></circle><circle cx="180" cy="110" r="2"><animate attributeName="opacity" values="1;0.2;1" dur="2.9s" repeatCount="indefinite"/></circle></g>
+</svg>

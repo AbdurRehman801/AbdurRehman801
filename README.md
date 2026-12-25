@@ -1,54 +1,80 @@
 <div align="center">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Hi+there!+I%27m+Yasir+Abdul+Rehman;Web+Application+Developer;React+%26+Next.js+Developer;Building+my+first+real+product)
+<img src="./assets/hero.svg" width="100%" alt="Yasir Abdul Rehman — React & Next.js Frontend Developer, Karachi, Pakistan" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=760&lines=Building+premium+web+apps;React+%7C+Next.js+%7C+Tailwind+CSS;Dashboards%2C+e-commerce+%26+web+products;From+Karachi%2C+Pakistan" alt="Typing headline" />
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=vercel&logoColor=white)](https://yasir-abdul-rehman-portfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yasir-abdul-rehman/)
+[![Email](https://img.shields.io/badge/Email-14141F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhayrehman1@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-128C7E?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923112964082)
 
 </div>
 
-**Web Application Developer** from Pakistan — I build modern web applications with **React & Next.js**.
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-🌐 **My portfolio:** [yasir-abdul-rehman-portfolio.vercel.app](https://yasir-abdul-rehman-portfolio.vercel.app/)
+## About Me
 
-## 🧰 My toolbox
+I'm a **Frontend Developer from Karachi, Pakistan**, building fast, premium web experiences with **React and Next.js** since 2021. I turn designs into pixel-perfect, animated interfaces — dashboards, e-commerce stores, business websites and complete web products.
 
-- **Frontend:** React, Next.js, JavaScript, TypeScript, HTML, CSS, Tailwind CSS
-- **Backend:** Node.js (currently levelling up on the backend side)
-- **Database:** MySQL
-- **Tools:** Git, GitHub, VS Code, Vercel
+- Building a complete **shop-management web app** end to end — admin panel, customer dashboard, stock tracking, shareable reports and AI-assisted checks
+- Currently a **Frontend Developer at Octillion Tech**
+- Focused on clean UI, smooth animations and performance
+- Open to freelance projects and agency collaboration
 
-## 💻 Skills
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+## Tech Stack
 
-## 📈 My journey
+<div align="center">
 
-Writing code since **2021**. I started with HTML/CSS/JavaScript practice projects, moved on to React apps, and I am now building my first real product — frontend, backend and database included.
+![React](https://img.shields.io/badge/React-14141F?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-14141F?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-14141F?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-14141F?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-14141F?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
+![Redux](https://img.shields.io/badge/Redux-14141F?style=for-the-badge&logo=redux&logoColor=A78BFA)
+![GSAP](https://img.shields.io/badge/GSAP-14141F?style=for-the-badge&logo=greensock&logoColor=88CE02)
+![Node.js](https://img.shields.io/badge/Node.js-14141F?style=for-the-badge&logo=nodedotjs&logoColor=339933)
+![MySQL](https://img.shields.io/badge/MySQL-14141F?style=for-the-badge&logo=mysql&logoColor=4479A1)
+![WordPress](https://img.shields.io/badge/WordPress-14141F?style=for-the-badge&logo=wordpress&logoColor=white)
+![Shopify](https://img.shields.io/badge/Shopify-14141F?style=for-the-badge&logo=shopify&logoColor=96BF48)
+![Git](https://img.shields.io/badge/Git-14141F?style=for-the-badge&logo=git&logoColor=F05032)
+![Vercel](https://img.shields.io/badge/Vercel-14141F?style=for-the-badge&logo=vercel&logoColor=white)
 
-## 📌 Featured projects
+</div>
 
-- **Chatty-V2** — a real-time chat application
-- **Campus_App** — a campus management application
-- **Ecommerce** — an e-commerce front-end
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-## 📊 GitHub stats
+## GitHub Stats
 
-![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AbdurRehman801&theme=tokyo_night)
+<div align="center">
 
-![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AbdurRehman801&theme=tokyo_night)
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AbdurRehman801&theme=tokyo_night" alt="GitHub stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AbdurRehman801&theme=tokyo_night" alt="Top languages" />
 
-![GitHub streak](https://streak-stats.demolab.com?user=AbdurRehman801&theme=tokyonight)
+<img src="https://streak-stats.demolab.com?user=AbdurRehman801&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-## 🐍 Contribution snake
+</div>
+
+## Contribution Snake
+
+<div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbdurRehman801/AbdurRehman801/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbdurRehman801/AbdurRehman801/output/github-contribution-grid-snake.svg">
-  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/AbdurRehman801/AbdurRehman801/output/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbdurRehman801/AbdurRehman801/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbdurRehman801/AbdurRehman801/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/AbdurRehman801/AbdurRehman801/output/github-contribution-grid-snake.svg" />
 </picture>
 
-## 📫 Reach me
+</div>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://yasir-abdul-rehman-portfolio.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdur-rehman-42ab00229/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhayrehman1@gmail.com)
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-Or through GitHub — open an issue on any of my repositories.
+<div align="center">
+
+### Let's build something premium
+
+[Portfolio](https://yasir-abdul-rehman-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/yasir-abdul-rehman/) · [dev.to](https://dev.to/abdurrehman801) · [Hashnode](https://yasirabdulrehman.hashnode.dev/)
+
+</div>
