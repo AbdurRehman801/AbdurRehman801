@@ -64,6 +64,8 @@ I'm a **Frontend Developer from Karachi, Pakistan**, building fast, premium web 
 
 <div align="center">
 
+<a href="https://abdurrehman801.github.io/remote-dev-jobs/"><img src="./assets/project-remote-jobs.svg" width="100%" alt="Remote Dev Jobs — live dashboard, updated daily" /></a>
+
 <a href="https://github.com/AbdurRehman801/Campus_App"><img src="./assets/project-1.svg" width="49%" alt="Campus_App" /></a>
 <a href="https://github.com/AbdurRehman801/Chatty-V2"><img src="./assets/project-2.svg" width="49%" alt="Chatty-V2" /></a>
 <a href="https://github.com/AbdurRehman801/React_Quiz_App"><img src="./assets/project-3.svg" width="49%" alt="React Quiz App" /></a>
