@@ -52,8 +52,8 @@ I'm a **Frontend Developer from Karachi, Pakistan**, building fast, premium web 
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=AbdurRehman801&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B0B12&title_color=A78BFA&icon_color=38BDF8&text_color=D6D6E8&ring_color=8B5CF6" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdurRehman801&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B0B12&title_color=A78BFA&text_color=D6D6E8" alt="Top languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AbdurRehman801&theme=tokyo_night" alt="GitHub stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AbdurRehman801&theme=tokyo_night" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=AbdurRehman801&theme=tokyonight&hide_border=true&background=0B0B12&ring=8B5CF6&fire=E879F9&currStreakLabel=A78BFA&sideLabels=38BDF8&dates=D6D6E8" alt="GitHub streak" />
 
