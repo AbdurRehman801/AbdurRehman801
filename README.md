@@ -66,7 +66,7 @@ I'm a **Frontend Developer from Karachi, Pakistan**, building fast, premium web 
 
 <a href="https://abdurrehman801.github.io/remote-dev-jobs/"><img src="./assets/project-remote-jobs.svg" width="100%" alt="Remote Dev Jobs — live dashboard, updated daily" /></a>
 
-<a href="https://abdurrehman801.github.io/rozana-rates/"><img src="./assets/project-rozana-rates.svg" width="100%" alt="Rozana Rates — daily gold, dollar and petrol rates for Pakistan" /></a>
+<a href="https://abdurrehman801.github.io/rozana-rates/"><img src="./assets/project-rozana-rates-v2.svg" width="100%" alt="Rozana Rates — daily gold, dollar and petrol rates for Pakistan" /></a>
 
 <a href="https://github.com/AbdurRehman801/Campus_App"><img src="./assets/project-1.svg" width="49%" alt="Campus_App" /></a>
 <a href="https://github.com/AbdurRehman801/Chatty-V2"><img src="./assets/project-2.svg" width="49%" alt="Chatty-V2" /></a>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a120e"/><stop offset=".55" stop-color="#0d1a12"/><stop offset="1" stop-color="#123524"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F5C518"/><stop offset=".5" stop-color="#34D399"/><stop offset="1" stop-color="#F5C518"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".85" cy=".2" r=".55">
+      <stop offset="0" stop-color="#34D399" stop-opacity=".35"/><stop offset="1" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx=".05" cy=".95" r=".5">
+      <stop offset="0" stop-color="#F5C518" stop-opacity=".28"/><stop offset="1" stop-color="#F5C518" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="896" height="226" rx="20" fill="url(#bg)" stroke="url(#edge)" stroke-width="2.5"/>
+  <rect x="2" y="2" width="896" height="226" rx="20" fill="url(#glow)"/>
+  <rect x="2" y="2" width="896" height="226" rx="20" fill="url(#glow2)"/>
+  <rect x="330" y="0" width="240" height="4" rx="2" fill="#ffffff" opacity=".85"/>
+  <text x="44" y="52" font-family="Segoe UI, Arial" font-size="15" font-weight="700" letter-spacing="3" fill="#F5C518">FEATURED PROJECT · LIVE</text>
+  <circle cx="788" cy="46" r="6" fill="#34D399">
+    <animate attributeName="opacity" values="1;.25;1" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="804" y="52" font-family="Segoe UI, Arial" font-size="15" font-weight="700" letter-spacing="2" fill="#34D399">LIVE</text>
+  <text x="44" y="108" font-family="Segoe UI, Arial" font-size="44" font-weight="800" fill="#ffffff">Rozana Rates</text>
+  <text x="44" y="142" font-family="Segoe UI, Arial" font-size="17" fill="#c9d6cd">Daily gold, dollar, petrol, silver and prize bond rates for Pakistan —</text>
+  <text x="44" y="166" font-family="Segoe UI, Arial" font-size="17" fill="#c9d6cd">refreshed every morning by GitHub Actions.</text>
+  <text x="44" y="192" font-family="Segoe UI, Arial" font-size="14" fill="#8fa89a">Gold graph · 19 currencies · Live cricket · WhatsApp share</text>
+  <g font-family="Segoe UI, Arial" font-size="13" font-weight="600">
+    <rect x="44" y="202" width="86" height="0" fill="none"/>
+  </g>
+  <g transform="translate(712,86)">
+    <polyline points="0,64 34,48 62,56 96,30 128,38 158,10" fill="none" stroke="#F5C518" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="0,64 34,48 62,56 96,30 128,38 158,10 158,78 0,78" fill="#F5C518" opacity=".12" stroke="none"/>
+    <circle cx="158" cy="10" r="5" fill="#F5C518">
+      <animate attributeName="r" values="5;7;5" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="0" y="100" font-family="Consolas, monospace" font-size="12" fill="#8fa89a">GOLD / TOLA</text>
+  </g>
+  <g font-family="Segoe UI, Arial" font-size="13" font-weight="600">
+    <rect x="44" y="200" width="84" height="0" fill="none"/>
+    <rect x="44" y="196" width="0" height="0" fill="none"/>
+  </g>
+</svg>
