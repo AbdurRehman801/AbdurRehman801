@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="430" viewBox="0 0 600 430">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#12060a"/><stop offset=".55" stop-color="#1c0a10"/><stop offset="1" stop-color="#050505"/>
+</linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#e11d48"/><stop offset=".55" stop-color="#f43f5e"/><stop offset="1" stop-color="#84cc16"/>
+</linearGradient>
+<radialGradient id="glow" cx=".85" cy=".18" r=".6">
+<stop offset="0" stop-color="#e11d48" stop-opacity=".36"/><stop offset="1" stop-color="#e11d48" stop-opacity="0"/>
+</radialGradient>
+<filter id="s" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="600" height="430" rx="22" fill="url(#bg)"/>
+<rect width="600" height="430" rx="22" fill="url(#glow)"/>
+<rect x="6" y="6" width="588" height="418" rx="18" fill="none" stroke="url(#edge)" stroke-width="2" filter="url(#s)"/>
+<rect x="6" y="6" width="588" height="418" rx="18" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="130 1870" stroke-linecap="round" filter="url(#s)"><animate attributeName="stroke-dashoffset" values="2000;0" dur="7s" repeatCount="indefinite"/></rect>
+<circle cx="516" cy="86" r="38" fill="#fde68a" opacity=".92"/>
+<circle cx="516" cy="86" r="38" fill="none" stroke="#f59e0b" stroke-width="2" opacity=".5"/>
+<text x="40" y="62" font-family="Segoe UI,Arial" font-size="15" font-weight="700" letter-spacing="4" fill="#fb7185">FEATURED PROJECT · GAME</text>
+<text x="40" y="132" font-family="Segoe UI,Arial" font-size="54" font-weight="900" letter-spacing="1" fill="#fff">TYPE<tspan fill="#e11d48">STORM</tspan></text>
+<text x="40" y="176" font-family="Segoe UI,Arial" font-size="20" fill="#d6d3d1">Zombie typing survival —</text>
+<text x="40" y="204" font-family="Segoe UI,Arial" font-size="20" fill="#d6d3d1">type the word, drop the zombie.</text>
+<text x="40" y="244" font-family="Segoe UI,Arial" font-size="16" fill="#a8a29e">Levels · Lives · WPM tracking</text>
+<text x="40" y="270" font-family="Segoe UI,Arial" font-size="16" fill="#a8a29e">Sound effects · Shareable score</text>
+<g font-family="JetBrains Mono,Consolas,monospace" font-size="18" font-weight="700">
+<rect x="40" y="300" width="122" height="40" rx="10" fill="rgba(0,0,0,.6)" stroke="#44403c"/><text x="60" y="327" fill="#84cc16">zom</text><text x="102" y="327" fill="#e7e5e4">bie</text>
+<rect x="178" y="300" width="138" height="40" rx="10" fill="rgba(0,0,0,.6)" stroke="#e11d48"/><text x="198" y="327" fill="#84cc16">haunt</text><text x="262" y="327" fill="#e7e5e4">ed</text>
+<rect x="332" y="300" width="108" height="40" rx="10" fill="rgba(0,0,0,.6)" stroke="#44403c"/><text x="352" y="327" fill="#e7e5e4">grave</text>
+</g>
+<g transform="translate(452,272) scale(.72)">
+<path d="M44 96l-4 58h13l6-44 6 44h13l-4-58z" fill="#292524"/>
+<path d="M38 52c0-8 10-14 22-14s22 6 22 14l4 46H34z" fill="#7f1d1d"/>
+<path d="M40 58L14 84l7 9 24-20zM80 58l26 26-7 9-24-20z" fill="#65a30d"/>
+<circle cx="60" cy="28" r="21" fill="#65a30d"/>
+<circle cx="52" cy="28" r="4" fill="#fef08a"/><circle cx="68" cy="28" r="4" fill="#fef08a"/>
+<path d="M50 42q10 7 20 0l-3 8h-14z" fill="#450a0a"/>
+</g>
+<circle cx="486" cy="392" r="6" fill="#84cc16"><animate attributeName="opacity" values="1;.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
+<text x="502" y="398" font-family="Segoe UI,Arial" font-size="15" font-weight="800" letter-spacing="3" fill="#84cc16">PLAY</text>
+</svg>
