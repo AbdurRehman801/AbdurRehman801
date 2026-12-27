@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs>
+<linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#12060a"/><stop offset="55%" stop-color="#1c0a10"/><stop offset="100%" stop-color="#050505"/>
+</linearGradient>
+<linearGradient id="neon" x1="0%" x2="100%">
+<stop offset="0%" stop-color="#e11d48"/><stop offset="55%" stop-color="#f43f5e"/><stop offset="100%" stop-color="#84cc16"/>
+</linearGradient>
+<radialGradient id="glow"><stop offset="0%" stop-color="#e11d48" stop-opacity=".38"/><stop offset="100%" stop-color="#e11d48" stop-opacity="0"/></radialGradient>
+<filter id="s" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="300" rx="22" fill="url(#bg)"/>
+<circle cx="1090" cy="40" r="190" fill="url(#glow)"/>
+<circle cx="1052" cy="72" r="42" fill="#fde68a" opacity=".9"/>
+<circle cx="1052" cy="72" r="42" fill="none" stroke="#f59e0b" stroke-width="2" opacity=".5"/>
+<rect x="6" y="6" width="1188" height="288" rx="18" fill="none" stroke="url(#neon)" stroke-width="2" filter="url(#s)"/>
+<rect x="6" y="6" width="1188" height="288" rx="18" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="140 2840" stroke-linecap="round" filter="url(#s)"><animate attributeName="stroke-dashoffset" values="2980;0" dur="7s" repeatCount="indefinite"/></rect>
+<g fill="#fff">
+<circle cx="90" cy="60" r="1.6"><animate attributeName="opacity" values=".1;1;.1" dur="2.6s" repeatCount="indefinite"/></circle>
+<circle cx="640" cy="44" r="1.4"><animate attributeName="opacity" values="1;.1;1" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="920" cy="240" r="1.5"><animate attributeName="opacity" values=".2;1;.2" dur="2.2s" repeatCount="indefinite"/></circle>
+</g>
+<text x="48" y="66" font-family="Segoe UI,Arial" font-size="15" font-weight="700" letter-spacing="4" fill="#fb7185">FEATURED PROJECT · BROWSER GAME</text>
+<circle cx="1052" cy="140" r="6" fill="#84cc16"><animate attributeName="opacity" values="1;.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
+<text x="1068" y="146" font-family="Segoe UI,Arial" font-size="15" font-weight="800" letter-spacing="3" fill="#84cc16">PLAY</text>
+<text x="48" y="128" font-family="Segoe UI,Arial" font-size="52" font-weight="900" letter-spacing="2" fill="#fff">TYPE<tspan fill="#e11d48">STORM</tspan></text>
+<text x="48" y="168" font-family="Segoe UI,Arial" font-size="20" fill="#d6d3d1">Zombie typing survival — type the word, drop the zombie</text>
+<text x="48" y="200" font-family="Segoe UI,Arial" font-size="16" fill="#a8a29e">Levels · Lives · WPM tracking · Sound effects · Shareable score</text>
+<g font-family="JetBrains Mono,Consolas,monospace" font-size="17" font-weight="700">
+<rect x="48" y="226" width="118" height="36" rx="9" fill="rgba(0,0,0,.6)" stroke="#44403c"/><text x="66" y="250" fill="#84cc16">zom</text><text x="104" y="250" fill="#e7e5e4">bie</text>
+<rect x="182" y="226" width="132" height="36" rx="9" fill="rgba(0,0,0,.6)" stroke="#e11d48"/><text x="200" y="250" fill="#84cc16">haunt</text><text x="258" y="250" fill="#e7e5e4">ed</text>
+<rect x="330" y="226" width="104" height="36" rx="9" fill="rgba(0,0,0,.6)" stroke="#44403c"/><text x="348" y="250" fill="#e7e5e4">grave</text>
+</g>
+<g transform="translate(872,150) scale(.62)">
+<path d="M44 96l-4 58h13l6-44 6 44h13l-4-58z" fill="#292524"/>
+<path d="M38 52c0-8 10-14 22-14s22 6 22 14l4 46H34z" fill="#7f1d1d"/>
+<path d="M40 58L14 84l7 9 24-20zM80 58l26 26-7 9-24-20z" fill="#65a30d"/>
+<circle cx="60" cy="28" r="21" fill="#65a30d"/>
+<circle cx="52" cy="28" r="4" fill="#fef08a"/><circle cx="68" cy="28" r="4" fill="#fef08a"/>
+<path d="M50 42q10 7 20 0l-3 8h-14z" fill="#450a0a"/>
+</g>
+</svg>
